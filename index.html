@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login & Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+        <h2>Login</h2>
+
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <button class="btn">Login</button>
+
+        <p>Don't have an account? <span onclick="showSignup()">Signup</span></p>
+
+        <div class="social">
+            <button >Login with Facebook</button>
+            <button >Login with Google</button>
+        </div>
+    </div>
+
+    <div class="form-box">
+        <h2>Signup</h2>
+
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Create Password">
+        <input type="password" placeholder="Confirm Password">
+
+        <button class="btn">Signup</button>
+
+        <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+
+        <div class="social">
+            <button >Login with Facebook</button>
+            <button >Login with Google</button>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
